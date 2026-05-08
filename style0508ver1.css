@@ -1,0 +1,19 @@
+/* 名前 */
+.name,
+.name * {
+  font-family: "Shunpu" !important;
+}
+
+/* 時間 */
+.time,
+.time * {
+  font-family: "Shunpu" !important;
+}
+
+/* 本文（2種類ある） */
+.line-text,
+.line-text *,
+.postMessage,
+.postMessage * {
+  font-family: "Shunpu" !important;
+}
